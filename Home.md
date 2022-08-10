@@ -3,9 +3,9 @@
 You are not Google. You do not need to know everything.  
 What you do need to know is...
 + [How to Google things](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki#how-to-google-things) 
-+ [The basics of several things]()
-+ [The existence of some things that you can reference]()
-+ [How to debug things](https://www.freecodecamp.org/news/what-is-debugging-how-to-debug-code/)
++ [The basics of several things](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki#the-basics-of-several-things)
++ [The existence of some things that you can reference](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki#)
++ [How to debug things](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki#)
 
 ---
 
