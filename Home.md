@@ -22,6 +22,13 @@ What you do need to know is...
 
 ### The basics of several things
 
+- [ ] [Learn 10 HTML Tags](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-HTML-Tags)
+- [ ] [Learn 10 CSS Properties](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties)
+- [ ] [Learn 10 Terminal Commands](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-Terminal-Commands) 
+- [ ] [Learn 10 Markdown Commands](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-Markdown-Commands)
+- [ ] [Learn 10 Github Commands Commands](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-Github-Commands-Commands)
+- [ ] [Learn 10 JavaScript Data Types & Structures](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-JavaScript-Data-Types-&-Structures)
+
 ---
 
 ### The existence of some things that you can reference
