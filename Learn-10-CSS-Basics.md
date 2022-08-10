@@ -6,12 +6,12 @@
 ---
 
 1. Inline, external, and internal CSS
-1.
-1.
-1.
-1.
-1.
-1.
-1.
-1.
-1.
+1. Colors
+1. Fonts
+1. Images
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
