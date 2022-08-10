@@ -7,15 +7,16 @@
 
 ---
 
-1. Inline, external, and internal CSS
-1. Colors
-1. Fonts
-1. Images
-1. Background
-1. Border
-1. Display
-1. Margins
-
+1. [Inline, external, and internal CSS](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties#inline-external-and-internal-css)
+1. [Colors](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties#colors)
+1. [Fonts](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties#fonts)
+1. [Images](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties#images)
+1. [Background](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties#background)
+1. [Border](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties#border)
+1. [Display](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties#display)
+1. [Margins](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties#margins)
+1. [Padding](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties#padding)
+1. [Box Model](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-CSS-Properties#box-model)
 ---
 
 ### Inline, external, and internal CSS
