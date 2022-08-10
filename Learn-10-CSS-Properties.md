@@ -15,5 +15,43 @@
 1. Border
 1. Display
 1. Margins
-1. Padding
-1. Box Model
+
+---
+
+### Inline, external, and internal CSS
+
+---
+
+### Colors
+
+---
+
+### Fonts
+
+---
+
+### Images
+
+---
+
+### Background
+
+---
+
+### Border
+
+---
+
+### Display
+
+---
+
+### Margins
+
+---
+
+### Padding
+
+---
+
+### Box Model
