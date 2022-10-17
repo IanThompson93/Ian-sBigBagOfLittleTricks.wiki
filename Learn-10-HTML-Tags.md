@@ -19,7 +19,7 @@
 
 ### Paragraph
 
-To write a paragraph, enclose text with <p></p> tags.
+To write a paragraph, enclose text with '''<p></p>''' tags.
 
 ---
 
