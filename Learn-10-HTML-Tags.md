@@ -27,6 +27,6 @@ Ex. `<p>Hello</p>`
 ### Anchor
 
 To add links to your page, use anchor tags.
-Ex. '<a href="https://google.com">Google</a>'
+Ex. `<a href="https://google.com">Google</a>`
 
 ---
