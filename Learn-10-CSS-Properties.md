@@ -21,12 +21,13 @@
 
 ### Inline, external, and internal CSS
 
+
 ---
 
 ### Colors
 
 To change the color of text
-```js
+```css
 color: red
 color: #ff0000
 ``
