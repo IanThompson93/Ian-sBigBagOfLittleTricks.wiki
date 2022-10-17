@@ -25,6 +25,12 @@
 
 ### Colors
 
+To change the color of text
+```js
+color: red
+color: #ff0000
+``
+
 ---
 
 ### Fonts
