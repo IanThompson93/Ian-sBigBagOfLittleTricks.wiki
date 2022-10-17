@@ -30,7 +30,7 @@ To change the color of text
 ```css
 color: red
 color: #ff0000
-``
+```
 
 ---
 
