@@ -6,7 +6,7 @@
 ---
 
 1. [Paragraph](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-HTML-Tags#paragraph)
-1. []()
+1. [Anchor]()
 1. []()
 1. []()
 1. []()
@@ -24,3 +24,9 @@ Ex. `<p>Hello</p>`
 
 ---
 
+### Anchor
+
+To add links to your page, use anchor tags.
+Ex. '<a href="https://google.com">Google</a>'
+
+---
