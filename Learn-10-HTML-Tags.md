@@ -5,7 +5,7 @@
 
 ---
 
-1. []()
+1. [Paragraph](https://github.com/IanThompson93/Ian-sBigBagOfLittleTricks/wiki/Learn-10-HTML-Tags#paragraph)
 1. []()
 1. []()
 1. []()
