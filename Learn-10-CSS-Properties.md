@@ -29,22 +29,22 @@
 Change the color of text using an HTML color name, HEX values, RGB values, RGBA values, HSL values, and HSLA.
 
 ```css
-// html color-name
+/* html color-name */
 color: red
 
-// hex-code
+/* hex-code */
 color: #ff0000
 
-// rgb values
+/* rgb values */
 
 
-// rgba values
+/* rgba values */
 
 
-// hsl
+/* hsl */
 
 
-// hsla
+/* hsla */
 ```
 
 To change the color of a background
