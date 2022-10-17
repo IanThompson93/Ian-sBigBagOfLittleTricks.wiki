@@ -20,7 +20,7 @@
 ### Paragraph
 
 To write a paragraph, enclose text with p tags.
-`<p>Hello</p>`
+Ex. `<p>Hello</p>`
 
 ---
 
