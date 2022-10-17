@@ -26,11 +26,19 @@
 
 ### Colors
 
+
+
+
 To change the color of text
 ```css
 color: red
 color: #ff0000
 ```
+
+#### Reference
+https://www.w3schools.com/html/html_colors.asp
+https://htmlcolorcodes.com/
+https://www.december.com/html/spec/color.html
 
 ---
 
