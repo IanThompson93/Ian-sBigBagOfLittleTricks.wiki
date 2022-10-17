@@ -71,3 +71,7 @@ color: #ff0000
   <li>One</li>
 </ol>
 ```
+Looks like this:
+<ol>
+  <li>One</li>
+</ol>
