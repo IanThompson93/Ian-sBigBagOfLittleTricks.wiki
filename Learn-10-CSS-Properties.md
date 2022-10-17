@@ -63,3 +63,11 @@ color: #ff0000
 ---
 
 ### Box Model
+
+## Lists
+
+```html
+<ol>
+  <li>One</li>
+</ol>
+```
